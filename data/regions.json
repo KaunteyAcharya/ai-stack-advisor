@@ -56,10 +56,10 @@
       "locale": "en-US",
       "residency": "us",
       "data_protection_note": "Sector and state laws, e.g. HIPAA (health) and CCPA/CPRA (California)",
-      "engineer_hourly_usd": 74.42,
+      "engineer_hourly_usd": 75.66,
       "engineer_hourly_is_sample": false,
       "tax_label": "Sales tax",
-      "staff_hourly_usd": 38.27,
+      "staff_hourly_usd": 38.55,
       "fte_hours_per_month": 160,
       "staff_hourly_is_sample": false
     },
