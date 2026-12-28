@@ -1,7 +1,7 @@
 {
   "notes": "Hourly labour costs from official statistics. Loaded cost = value × employer on-cost multiplier (1 when the statistic already includes employer costs). These are whole-economy or occupation-group averages, a proxy for the person doing the work today; replace with your own payroll figures where you have them.",
   "last_reviewed": "2026-10-16",
-  "fx_as_of": "2026-10-13",
+  "fx_as_of": "2026-11-02",
   "regions": {
     "IN": {
       "staff": {
@@ -26,22 +26,22 @@
     },
     "US": {
       "staff": {
-        "value": 38.27,
+        "value": 38.55,
         "currency": "USD",
         "per": "hour",
         "loaded": true,
         "statistic": "BLS Employer Costs for Employee Compensation: civilian workers, office and administrative support, total compensation per hour worked",
-        "period": "June 2026",
+        "period": "September 2026",
         "source_url": "https://www.bls.gov/news.release/ecec.t02.htm",
         "confidence": "benchmark"
       },
       "engineer": {
-        "value": 74.42,
+        "value": 75.66,
         "currency": "USD",
         "per": "hour",
         "loaded": true,
         "statistic": "BLS Employer Costs for Employee Compensation: civilian workers, professional and related occupations, total compensation per hour worked",
-        "period": "June 2026",
+        "period": "September 2026",
         "source_url": "https://www.bls.gov/news.release/ecec.t02.htm",
         "confidence": "benchmark"
       },
@@ -51,8 +51,8 @@
         "source_url": "https://www.bls.gov/news.release/ecec.nr0.htm",
         "confidence": "verified"
       },
-      "staff_loaded_local": 38.27,
-      "staff_loaded_usd": 38.27,
+      "staff_loaded_local": 38.55,
+      "staff_loaded_usd": 38.55,
       "fx_rate_used": 1
     },
     "CA": {
